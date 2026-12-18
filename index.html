@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReplyBy — 공문에 숨은 기한을 읽어드립니다</title>
+  <meta name="description" content="ReplyBy reads a Korean administrative notice — a fine, a tax bill, an order — finds the statutory deadline (holidays included) and drafts the objection. Runs entirely in your browser.">
+  <meta name="theme-color" content="#1b2f45">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2f45'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f3ecdc' stroke-width='3'/%3E%3Ctext x='32' y='38' font-size='19' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23e2553f'%3E60%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="ReplyBy">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="9" fill="none" stroke="#e2553f" stroke-width="1.6" stroke-dasharray="2.2 2.4"/><path d="M10.5 16.4l3.5 3.4 7.5-7.6" fill="none" stroke="#e2553f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>ReplyBy</strong>
+          <small data-i18n="brand.tag"></small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#how" data-i18n="nav.how"></a>
+        <a href="#samples" data-i18n="nav.samples"></a>
+        <a href="#saved" data-i18n="nav.saved"></a>
+      </nav>
+      <div class="top-actions">
+        <span class="privacy-pill" data-i18n="nav.privacy"></span>
+        <button id="lang-btn" class="ghost-btn" type="button" data-i18n="nav.lang"></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+      <h1 class="hero-h1">
+        <span data-i18n="hero.h1a"></span>
+        <span data-i18n="hero.h1b"></span>
+        <em data-i18n="hero.h1c"></em>
+      </h1>
+      <p class="lede" data-i18n="hero.lede"></p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#input-section" data-i18n="hero.cta_paste"></a>
+        <a class="btn ghost-light" href="#samples" data-i18n="hero.cta_sample"></a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong data-i18n="hero.stat1n"></strong><span data-i18n="hero.stat1l"></span></li>
+        <li><strong data-i18n="hero.stat2n"></strong><span data-i18n="hero.stat2l"></span></li>
+        <li><strong data-i18n="hero.stat3n"></strong><span data-i18n="hero.stat3l"></span></li>
+      </ul>
+    </div>
+
+    <aside class="hero-specimen" aria-hidden="true">
+      <div class="specimen-paper">
+        <div class="specimen-clip"></div>
+        <p class="specimen-title">과태료 부과 통지서</p>
+        <div class="specimen-row"><span>부과금액</span><b>₩40,000</b></div>
+        <div class="specimen-row"><span>통지일</span><b>2026. 12. 08</b></div>
+        <p class="specimen-quote">“이의제기를 <span class="hl">받은 날부터 60일</span> 이내에…”</p>
+        <div class="specimen-down">▼</div>
+        <div class="specimen-verdict">
+          <div>
+            <small>이의제기 · 질서위반행위규제법 제20조</small>
+            <strong>2027. 02. 10</strong>
+          </div>
+          <span class="stamp-sm">D-54</span>
+        </div>
+        <p class="specimen-foot">2월 6일(토)·설 연휴 → 다음 영업일로 이동</p>
+      </div>
+    </aside>
+  </section>
+
+  <main id="main">
+    <section class="how" id="how">
+      <h2 data-i18n="how.title"></h2>
+      <ol class="how-list">
+        <li><span class="how-num">01</span><h3 data-i18n="how.s1t"></h3><p data-i18n="how.s1b"></p></li>
+        <li><span class="how-num">02</span><h3 data-i18n="how.s2t"></h3><p data-i18n="how.s2b"></p></li>
+        <li><span class="how-num">03</span><h3 data-i18n="how.s3t"></h3><p data-i18n="how.s3b"></p></li>
+      </ol>
+    </section>
+
+    <section class="panel input-panel" id="input-section">
+      <div class="panel-head">
+        <p class="kicker" data-i18n="input.kicker"></p>
+        <h2 data-i18n="input.title"></h2>
+        <p class="panel-help" data-i18n="input.help"></p>
+      </div>
+      <label class="sr-only" for="notice-input">Notice text</label>
+      <textarea id="notice-input" spellcheck="false" rows="9"></textarea>
+      <div class="input-bar">
+        <button id="btn-analyze" class="btn primary" type="button" data-i18n="input.analyze"></button>
+        <button id="btn-clear" class="btn ghost" type="button" data-i18n="input.clear"></button>
+        <span id="input-msg" class="input-msg" role="status"></span>
+      </div>
+      <p class="privacy-line">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span data-i18n="input.privacy"></span>
+      </p>
+      <div class="samples" id="samples">
+        <div class="samples-head">
+          <h3 data-i18n="samples.title"></h3>
+          <span data-i18n="samples.note"></span>
+        </div>
+        <div id="sample-chips" class="sample-chips"></div>
+      </div>
+    </section>
+
+    <section id="result" class="result" hidden aria-live="polite"></section>
+
+    <section id="saved" class="saved-section no-print">
+      <div class="saved-head">
+        <h2 data-i18n="saved.title"></h2>
+        <span data-i18n="saved.note"></span>
+      </div>
+      <div id="saved-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <p class="footer-brand"><strong>ReplyBy</strong> · <span data-i18n="footer.stack"></span></p>
+      <p data-i18n="footer.disclaimer"></p>
+      <p data-i18n="footer.made"></p>
+      <p><a href="#top" data-i18n="footer.top"></a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="src/holidays.js"></script>
+  <script src="src/clock.js"></script>
+  <script src="src/parser.js"></script>
+  <script src="src/samples.js"></script>
+  <script src="src/rules.js"></script>
+  <script src="src/letter.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

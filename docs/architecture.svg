@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2a5273"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c3412d"/></marker></defs>
+<rect width="1200" height="780" fill="#f2ebda"/>
+<rect x="14" y="14" width="1172" height="752" fill="none" stroke="#d7cbb3" stroke-width="1.5" rx="6"/>
+<text x="40" y="48" font-family="'Noto Serif CJK KR', Georgia, serif" font-size="27" font-weight="900" fill="#10263a" text-anchor="start" letter-spacing="0">ReplyBy — system architecture</text>
+<text x="40" y="70" font-family="'Noto Sans CJK KR', sans-serif" font-size="13.5" font-weight="400" fill="#6b7886" text-anchor="start" letter-spacing="0">Everything below happens inside one browser tab: no server, no API key, no request after page load.</text>
+<rect x="848" y="24" width="318" height="40" rx="999" fill="#10263a" stroke="#10263a" stroke-width="1.5"/>
+<text x="1007" y="49" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="700" fill="#cfe8d9" text-anchor="middle" letter-spacing="0">● 100% on-device · 0 network calls</text>
+<rect x="30" y="92" width="1140" height="560" rx="18" fill="#fffdf7" stroke="#c9bda3" stroke-width="2"/>
+<text x="50" y="116" font-family="'Noto Sans CJK KR', sans-serif" font-size="12" font-weight="800" fill="#6b7886" text-anchor="start" letter-spacing="1.2">BROWSER TAB — static site on GitHub Pages (index.html + style.css + src/*.js)</text>
+<rect x="50" y="130" width="760" height="62" rx="12" fill="#f3f8fd" stroke="#b8cee0" stroke-width="1.5"/>
+<text x="66" y="155" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#1c3f5e" text-anchor="start" letter-spacing="0">① Notice text  (paste, any Korean administrative notice)</text>
+<text x="66" y="176" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#4a5a6e" text-anchor="start" letter-spacing="0">과태료 · 범칙금 · 지방세 · 국세 · 행정처분 · 정보공개 — or pick one of six synthetic samples</text>
+<rect x="824" y="130" width="336" height="62" rx="12" fill="#f3f8fd" stroke="#b8cee0" stroke-width="1.5"/>
+<text x="840" y="155" font-family="'Noto Sans CJK KR', sans-serif" font-size="15" font-weight="800" fill="#1c3f5e" text-anchor="start" letter-spacing="0">② Sample notices ×6 (synthetic)</text>
+<text x="840" y="176" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#4a5a6e" text-anchor="start" letter-spacing="0">src/samples.js — written for the demo</text>
+<line x1="430" y1="192" x2="430" y2="222" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="990" y1="192" x2="990" y2="222" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="50" y="224" width="350" height="212" rx="14" fill="#f6f1e6" stroke="#c9bda3" stroke-width="1.8"/>
+<text x="68" y="250" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#9c6d21" text-anchor="start" letter-spacing="1">PARSER  ·  src/parser.js</text>
+<text x="68" y="274" font-family="'Noto Sans CJK KR', sans-serif" font-size="16" font-weight="800" fill="#10263a" text-anchor="start" letter-spacing="0">normalise → classify → extract</text>
+<text x="68" y="300" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• weighted keyword classifier (type + confidence)</text>
+<text x="68" y="320" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• labelled dates: 통지일 · 납부·의견·위반일시</text>
+<text x="68" y="340" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• amounts: 40,000원 / 30만원 / 금삼백만원</text>
+<text x="68" y="360" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• violation facts, vehicle, doc no., agency</text>
+<text x="68" y="380" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• cites articles; resolves 「같은 법 제N조」</text>
+<text x="68" y="400" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• keeps the source excerpt for every value</text>
+<rect x="420" y="224" width="360" height="212" rx="14" fill="#f6f1e6" stroke="#c9bda3" stroke-width="1.8"/>
+<text x="438" y="250" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#9c6d21" text-anchor="start" letter-spacing="1">RULE BOOK  ·  src/rules.js</text>
+<text x="438" y="274" font-family="'Noto Sans CJK KR', sans-serif" font-size="16" font-weight="800" fill="#10263a" text-anchor="start" letter-spacing="0">7 types + fallback · 19 clocks · receipts</text>
+<text x="438" y="300" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• each clock: title, days, statute, explanation</text>
+<text x="438" y="320" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• what happens if it passes — and the money</text>
+<text x="438" y="340" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• the paths the law leaves open</text>
+<text x="438" y="360" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• checklist + notes (e.g. 50% reduction)</text>
+<text x="438" y="380" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• exact article quotes with “as of” dates</text>
+<text x="438" y="400" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• text in 한국어 + English</text>
+<rect x="800" y="224" width="350" height="212" rx="14" fill="#f6f1e6" stroke="#c9bda3" stroke-width="1.8"/>
+<text x="818" y="250" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#9c6d21" text-anchor="start" letter-spacing="1">CLOCK ENGINE  ·  src/clock.js</text>
+<text x="818" y="274" font-family="'Noto Sans CJK KR', sans-serif" font-size="16" font-weight="800" fill="#10263a" text-anchor="start" letter-spacing="0">date arithmetic for statutory periods</text>
+<text x="818" y="300" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• day 1 = receipt + 1  (민법 제157조)</text>
+<text x="818" y="320" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• last day = receipt + N</text>
+<text x="818" y="340" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• Sat · Sun · holiday → next working day</text>
+<text x="818" y="360" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">  (민법 제161조, 행정기본법 제6조)</text>
+<text x="818" y="380" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• stated date (납부기한) rolls the same way</text>
+<text x="818" y="400" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• chained periods: traffic 2nd window</text>
+<text x="818" y="420" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• holidays: 2026–2027 map, substitutes incl.</text>
+<line x1="400" y1="330" x2="418" y2="330" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="780" y1="330" x2="798" y2="330" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="50" y="480" width="350" height="118" rx="12" fill="#fffdf7" stroke="#1b3a57" stroke-width="1.8"/>
+<text x="66" y="506" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#1b3a57" text-anchor="start" letter-spacing="0.8">VERDICT &amp; CLOCKS</text>
+<text x="66" y="528" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• hero countdown D-54 + stamp</text>
+<text x="66" y="546" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• all clocks with arithmetic trace</text>
+<text x="66" y="564" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• paths · consequences · checklist</text>
+<text x="66" y="582" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• statute receipts (quotes)</text>
+<rect x="420" y="480" width="360" height="118" rx="12" fill="#fffdf7" stroke="#9c6d21" stroke-width="1.8"/>
+<text x="436" y="506" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#9c6d21" text-anchor="start" letter-spacing="0.8">LETTER BUILDER · src/letter.js</text>
+<text x="436" y="528" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• 6 formal Korean replies</text>
+<text x="436" y="546" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• grounds → numbered paragraphs</text>
+<text x="436" y="564" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• facts injected from parsed fields</text>
+<text x="436" y="582" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• copy · print/PDF · .txt</text>
+<rect x="800" y="480" width="350" height="118" rx="12" fill="#fffdf7" stroke="#2f6a4f" stroke-width="1.8"/>
+<text x="816" y="506" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#2f6a4f" text-anchor="start" letter-spacing="0.8">LIBRARY &amp; EXPORT</text>
+<text x="816" y="528" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• localStorage list with D-day</text>
+<text x="816" y="546" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• deadline alarms → .ics (3 days)</text>
+<text x="816" y="564" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• bilingual UI (ko / en)</text>
+<text x="816" y="582" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="400" fill="#33475b" text-anchor="start" letter-spacing="0">• no network calls</text>
+<line x1="225" y1="436" x2="225" y2="476" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="600" y1="436" x2="600" y2="476" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="975" y1="436" x2="975" y2="476" stroke="#2a5273" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="50" y="612" width="1100" height="26" rx="6" fill="#f2ebda" stroke="#e0d5c0" stroke-width="1"/>
+<text x="62" y="630" font-family="'Noto Sans Mono CJK KR', monospace" font-size="11.5" font-weight="600" fill="#6b7886" text-anchor="start" letter-spacing="0">static files only:  index.html  ·  style.css  ·  src/{holidays, clock, parser, rules, letter, i18n, samples, app}.js   —   no fetch(), no cookies, no analytics, no CDN</text>
+<text x="40" y="690" font-family="'Noto Sans CJK KR', sans-serif" font-size="12.5" font-weight="800" fill="#6b7886" text-anchor="start" letter-spacing="1">DATA &amp; SOURCES   (embedded as code/data at build time — not fetched at runtime)</text>
+<rect x="40" y="702" width="356" height="50" rx="10" fill="#fbf7ee" stroke="#d7cbb3" stroke-width="1.3"/>
+<text x="54" y="722" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#10263a" text-anchor="start" letter-spacing="0">Statute text — law.go.kr (Dec 2026)</text>
+<text x="54" y="741" font-family="'Noto Sans CJK KR', sans-serif" font-size="9.5" font-weight="400" fill="#6b7886" text-anchor="start" letter-spacing="0">질서위반행위규제법 · 도로교통법 · 지방세기본법 · 국세기본법 · 행정심판법 · 행정소송법 · 정보공개법 · 민법</text>
+<rect x="412" y="702" width="356" height="50" rx="10" fill="#fbf7ee" stroke="#d7cbb3" stroke-width="1.3"/>
+<text x="426" y="722" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#10263a" text-anchor="start" letter-spacing="0">Public holidays 2026–2027 — src/holidays.js</text>
+<text x="426" y="741" font-family="'Noto Sans CJK KR', sans-serif" font-size="9.5" font-weight="400" fill="#6b7886" text-anchor="start" letter-spacing="0">관공서의 공휴일에 관한 규정 + 월력요항 · substitutes · 2026-06-03 election · no 임시공휴일</text>
+<rect x="784" y="702" width="376" height="50" rx="10" fill="#fbf7ee" stroke="#d7cbb3" stroke-width="1.3"/>
+<text x="798" y="722" font-family="'Noto Sans CJK KR', sans-serif" font-size="13" font-weight="800" fill="#10263a" text-anchor="start" letter-spacing="0">Delivery — GitHub Pages (static)</text>
+<text x="798" y="741" font-family="'Noto Sans CJK KR', sans-serif" font-size="9.5" font-weight="400" fill="#6b7886" text-anchor="start" letter-spacing="0">https://hwj030917-dev.github.io/replyby/ · tests: tools/check.py (Playwright) · MIT License</text>
+</svg>
