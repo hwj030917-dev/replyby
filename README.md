@@ -8,7 +8,7 @@ Built for **[Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com/)** (Open 
 
 - **Live app:** https://hwj030917-dev.github.io/replyby/
 - **Repository:** https://github.com/hwj030917-dev/replyby
-- **Devpost:** https://devpost.com/software/replyby (submission page)
+- **Devpost:** https://devpost.com/software/replyby-read-the-deadline-hidden-in-an-official-notice
 - **Thumbnail:** [`docs/thumbnail.png`](docs/thumbnail.png) · **Architecture:** [`docs/architecture.png`](docs/architecture.png)
 
 ![ReplyBy](docs/thumbnail.png)
@@ -85,7 +85,7 @@ Everything is also in English: press **EN** in the top bar (or add `?lang=en`). 
 | ![English](docs/07-english.png) | ![Mobile](docs/09-mobile.png) |
 | English mode | 390 px mobile |
 
-Also: [`docs/06-info-denial.png`](docs/06-info-denial.png), [`docs/10-paths.png`](docs/10-paths.png), [`docs/11-library.png`](docs/11-library.png).
+Also: [`docs/06-info-denial.png`](docs/06-info-denial.png), [`docs/10-paths.png`](docs/10-paths.png), [`docs/11-library.png`](docs/11-library.png), and [`docs/12-devpost-submitted.png`](docs/12-devpost-submitted.png) (the Devpost page after submission).
 
 ## How it works
 
